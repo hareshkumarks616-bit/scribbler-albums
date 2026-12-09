@@ -15,11 +15,11 @@ import io.swagger.v3.oas.annotations.security.SecurityScheme;
         title = "Album API",
         version = "1.0", // Cleaned up version string
         description = "Spring Boot Restful API Demo by Haresh",
-        termsOfService = "https://hareshkumar.org",
+        termsOfService = "https://scribbler-cms.onrender.com/",
         contact = @Contact(
             name = "Scribbler-Blogs",
             email = "mailtohareshkumar616@gmail.com", 
-            url = "https://hareshkumar.org"
+            url = "https://scribbler-cms.onrender.com/"
         ),
         license = @License(
             name = "Apache 2.0",
