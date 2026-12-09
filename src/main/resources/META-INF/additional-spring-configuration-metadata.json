@@ -1,0 +1,62 @@
+{"properties": [
+  {
+    "name": "Server.port",
+    "type": "java.lang.String",
+    "description": "A description for 'Server.port'"
+  },
+  {
+    "name": "spring.datasouurce.username",
+    "type": "java.lang.String",
+    "description": "A description for 'spring.datasouurce.username'"
+  },
+  {
+    "name": "spring.servlet.multipat.max-file-size",
+    "type": "java.lang.String",
+    "description": "A description for 'spring.servlet.multipat.max-file-size'"
+  },
+  {
+    "name": "rsa.public-key",
+    "type": "java.lang.String",
+    "description": "A description for 'rsa.public-key'"
+  },
+  {
+    "name": "app.cors.allowed-origins",
+    "type": "java.lang.String",
+    "description": "A description for 'app.cors.allowed-origins'"
+  },
+  {
+    "name": "storage.s3.endpoint",
+    "type": "java.lang.String",
+    "description": "A description for 'storage.s3.endpoint'"
+  },
+  {
+    "name": "storage.s3.access-key",
+    "type": "java.lang.String",
+    "description": "A description for 'storage.s3.access-key'"
+  },
+  {
+    "name": "storage.s3.secret-key",
+    "type": "java.lang.String",
+    "description": "A description for 'storage.s3.secret-key'"
+  },
+  {
+    "name": "storage.s3.bucket",
+    "type": "java.lang.String",
+    "description": "A description for 'storage.s3.bucket'"
+  },
+  {
+    "name": "storage.s3.public-base-url",
+    "type": "java.lang.String",
+    "description": "A description for 'storage.s3.public-base-url'"
+  },
+  {
+    "name": "storage.s3.region",
+    "type": "java.lang.String",
+    "description": "A description for 'storage.s3.region'"
+  },
+  {
+    "name": "rsa.private-key",
+    "type": "java.lang.String",
+    "description": "A description for 'rsa.private-key'"
+  }
+]}
